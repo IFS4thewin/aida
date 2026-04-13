@@ -39,4 +39,4 @@ export default defineConfig([
       'no-debugger': 'warn',
     },
   },
-])
+]);

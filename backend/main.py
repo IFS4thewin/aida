@@ -23,6 +23,8 @@ from middleware.rate_limit import limiter, rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
 from slowapi.middleware import SlowAPIMiddleware
 
+import utils.transport
+import utils.session
 # Setup structured logging
 setup_logging(
     log_level=settings.LOG_LEVEL,
